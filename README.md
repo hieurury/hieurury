@@ -5,40 +5,37 @@
 ---
 ## About Me
 
+▶️ Software Engineering student at [`Can Tho University`](https://ctu.edu.vn)
 
+▶️ I'm really into `Node.js` and `Vue`.
 
-▶️ Software Engineering student at <a href="https://ctu.edu.vn"><span style="display: inline-flex; align-items: center;"><span style="background-color: skyblue; color: white; padding: 4px 8px">Can Tho University</span> <img src="assets/logo-ctu.png" width="40" /></span></a>
+▶️ `Tailwind CSS` 👈 This one is totally my thing!
 
+▶️ I also work with `TypeScript`, but we're not exactly best friends yet.
 
-▶️ I'm really into <span style="color: green">Node.js</span> and <span style="color: green">Vue</span>.
+▶️ I like `Java` and `Python` too, but somehow fate never brought us together.
 
-▶️ <span style="color: skyblue">Tailwind CSS</span> 👈 This one is totally my thing!
+▶️ `PHP` 👈 Honestly, I've never crossed paths with this guy in my life!
 
-▶️ I also work with <span style="color: blue">TypeScript</span>, but we're not exactly best friends yet.
-
-▶️ I like <span style="color: orange">Java</span> and <span style="color: green">Python</span> too, but somehow fate never brought us together.
-
-▶️ <span style="color: purple">PHP</span> 👈 Honestly, I've never crossed paths with this guy in my life!
-
-▶️ I've also spent some time with <span style="color: orangered">NestJS</span> and <span style="color: blue">C++</span>.
+▶️ I've also spent some time with `NestJS` and `C++`.
 
 ---
 
 ## Experience
 
-📃 Familiar with both <span style="background-color: skyblue; padding: 0 2px">static</span> and <span style="background-color: yellow; padding: 0 2px">dynamic</span> web development.
+📃 Familiar with both `static` and `dynamic` web development.
 
-📃 Built small-scale <span style="background-color: orange; padding: 0 2px">backend servers</span> designed for reasonable traffic and basic security requirements.
+📃 Built small-scale `backend servers` designed for reasonable traffic and basic security requirements.
 
-📃 Have a basic understanding of operating systems and some experience setting up <span style="background-color: yellow; padding: 0 2px">Linux servers</span>.
+📃 Have a basic understanding of operating systems and some experience setting up `Linux servers`.
 
-📃 Dabbled in <span style="background-color: skyblue; padding: 0 2px">IoT</span> through a few beginner-friendly projects.
+📃 Dabbled in `IoT` through a few beginner-friendly projects.
 
-📃 Built desktop applications using <span style="background-color: greenyellow; padding: 0 2px">Tauri</span>.
+📃 Built desktop applications using `Tauri`.
 
-📃 Comfortable working with <span style="background-color: skyblue; padding: 0 2px">object-oriented programming</span> concepts.
+📃 Comfortable working with `Object-Oriented Programming (OOP)` concepts.
 
-📃 Having <span style="background-color: skyblue; padding: 0 2px">Vibe Coding</span> skills.
+📃 Having some `Vibe Coding` skills.
 
 ---
 
